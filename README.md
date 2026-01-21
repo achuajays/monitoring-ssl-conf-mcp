@@ -20,11 +20,11 @@ This is a Model Context Protocol (MCP) server that provides a tool to check SSL 
 
 ```mermaid
 graph TD
-    User[User / Client] -->|Request: check_ssl(domain)| MCP[MCP Server]
-    MCP -->|Read .env| Env[.env File]
-    MCP -->|HTTPS GET Request| RapidAPI[RapidAPI: check-ssl]
-    RapidAPI -->|JSON Response| MCP
-    MCP -->|Result String| User
+    User[User / Client] -->|"Request: check_ssl(domain)"| MCP[MCP Server]
+    MCP -->|"Read .env"| Env[.env File]
+    MCP -->|"HTTPS GET Request"| RapidAPI[RapidAPI: check-ssl]
+    RapidAPI -->|"JSON Response"| MCP
+    MCP -->|"Result String"| User
 ```
 
 ## Usage
